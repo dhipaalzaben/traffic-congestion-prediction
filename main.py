@@ -13,7 +13,7 @@ from sklearn.metrics import (
     roc_auc_score,
 )
 
-data = pd.read_csv("data/Metro_Interstate_Traffic_Volume.csv.gz")
+data = pd.read_csv("/Metro_Interstate_Traffic_Volume.csv.gz")
 print("\n=== Dataset Information ===")
 print("Dataset Shape:", data.shape)
 print("\nMissing Values:")
